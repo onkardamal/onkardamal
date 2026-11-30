@@ -1,55 +1,75 @@
-<p align="left">
-  <sub>ONKAR DAMALE&nbsp;&nbsp; / &nbsp;&nbsp;AI · SOFTWARE · RESEARCH</sub>
-</p>
-
-# onkar<span>.</span>
-
-**Engineering intelligent systems. Exploring what else they can do.**
-
-I’m a Computer Science (AI & ML) undergraduate interested in the space between applied machine learning, software engineering, and thoughtful product design. I like taking ideas from a rough problem statement to something people can actually use — and understanding the trade-offs along the way.
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/onkar-haribhau-damale">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/onkardamal?tab=repositories">Repositories</a>
-</p>
-
 <p align="center">
-  <img src="./assets/contour-field.svg" alt="A quiet topographic contour field, with a single muted sage path crossing the terrain." width="100%">
+  <img src="./assets/header.svg" alt="Onkar Damale. AI/ML and software engineering. I build practical software and intelligent systems, from the interface down to the data." width="100%">
 </p>
+
+I'm Onkar, a Computer Science (AI & ML) student. I build practical software and intelligent systems, from the interface down to the data: full-stack apps, applied machine learning tools and security-minded backends.
+
+<p>
+  <a href="https://www.linkedin.com/in/onkar-haribhau-damale"><img alt="LinkedIn: Onkar Damale" src="https://img.shields.io/badge/LinkedIn-Onkar%20Damale-0B1220?style=flat-square&logo=linkedin&logoColor=22D3EE&labelColor=111A2E"></a>
+  <a href="https://github.com/onkardamal?tab=repositories"><img alt="All repositories on GitHub" src="https://img.shields.io/badge/GitHub-All%20repositories-0B1220?style=flat-square&logo=github&logoColor=8B5CF6&labelColor=111A2E"></a>
+</p>
+
+<img src="./assets/divider.svg" alt="" width="100%">
 
 ## Selected work
 
-A few projects across applied AI, full-stack engineering, security, and interface design.
+<p align="center"><a href="https://github.com/onkardamal/TallyBrewers"><img src="./assets/card-securebank.svg" alt="SecureBank: passwordless passkey sign-in. Java 21, Spring Boot, PostgreSQL, React." width="600"></a></p>
 
-| Project | What it explores |
+<p>Passkey (WebAuthn) sign-in service with a React client. Hashed, rotating refresh tokens, CSRF protection and rate limiting. The service refuses to start with a missing or weak JWT signing key, and unit tests cover that check.</p>
+
+<p><a href="https://github.com/onkardamal/TallyBrewers">SecureBank repository</a> · <a href="https://securebank-pink.vercel.app">SecureBank live demo</a></p>
+
+<p>Personal project, not a certified banking product. UI redesign and cross-device / step-up sign-in contributed by Rahul.</p>
+
+<p align="center"><a href="https://github.com/onkardamal/CivicSankalp"><img src="./assets/card-civicsankalp.svg" alt="CivicSankalp: civic issue reporting. Expo, Express, PostgreSQL, Drizzle." width="600"></a></p>
+
+<p>Citizen app (Expo, mobile and web) for reporting local infrastructure issues with GPS, category and photo, plus an admin web dashboard on the same Express API. Optional AI triage behind one provider interface (Gemini, OpenAI, Azure OpenAI or a mock).</p>
+
+<p><a href="https://github.com/onkardamal/CivicSankalp">CivicSankalp repository</a></p>
+
+<p>A GitHub Actions workflow is configured to run lint, typecheck, a server build and an API smoke test against PostgreSQL.</p>
+
+<p align="center"><a href="https://github.com/onkardamal/crop-mate"><img src="./assets/card-cropmate.svg" alt="CropMate: crop recommendation. Python, Flask, scikit-learn." width="600"></a></p>
+
+<p>Flask app that recommends one of 22 crops from soil nutrients and climate readings with a Random Forest model, plus crop comparison, a profitability calculator and a seasonal calendar. The README documents which data is sample data and which third-party location services the app calls.</p>
+
+<p><a href="https://github.com/onkardamal/crop-mate">CropMate repository</a></p>
+
+<p>Builds on an initial model, notebook, dataset and Flask app by <a href="https://github.com/Chando0185">@Chando0185</a>.</p>
+
+<p align="center"><a href="https://github.com/onkardamal/foodrescue-ai"><img src="./assets/card-foodrescue.svg" alt="FoodRescue AI: food inventory and safe donation. React, TypeScript, Firebase, Gemini." width="600"></a></p>
+
+<p>Food-inventory and donation demo (SaveBite): expiry tracking, an NGO map, donations gated on food-safety rules, and optional Gemini features for food scanning and recipes. Available in English, Hindi and Marathi.</p>
+
+<p><a href="https://github.com/onkardamal/foodrescue-ai">FoodRescue AI repository</a> · <a href="https://savebite-alpha.vercel.app">FoodRescue AI live demo</a></p>
+
+<p>Built with <a href="https://github.com/Shyamsundar-eng">@Shyamsundar-eng</a> and <a href="https://github.com/Trupti-Varma">@Trupti-Varma</a>.</p>
+
+<p align="center"><a href="https://github.com/onkardamal/PixelFix"><img src="./assets/card-pixelfix.svg" alt="PixelFix: unofficial NCES EduLocator redesign concept. HTML, CSS, vanilla JavaScript." width="600"></a></p>
+
+<p>Independent front-end redesign of the NCES EduLocator in plain HTML, CSS and JavaScript: search with autocomplete, a state tile map, three result views, side-by-side comparison and CSV export, all on a 75-record sample.</p>
+
+<p><a href="https://github.com/onkardamal/PixelFix">PixelFix repository</a> · <a href="https://pixel-fix.vercel.app">PixelFix live demo</a></p>
+
+<p>A design exercise, not an official NCES or government site.</p>
+
+<img src="./assets/divider.svg" alt="" width="100%">
+
+## Tech I work with
+
+| Area | Technologies |
 | --- | --- |
-| [**Acoustic Reef**](https://github.com/onkardamal/acoustic-reef-research) · Research | A confound-aware research project investigating how much AI-detected difference between coral reef soundscapes survives site-, recorder-, and time-held-out evaluation. Currently at proposal and dataset-audit stage; no experimental results are claimed. |
-| [**SecureBank**](https://github.com/onkardamal/TallyBrewers) · Java · Spring Boot · React | A passkey (WebAuthn) sign-in service with rotating refresh tokens, CSRF protection, and rate limiting. Personal project, not a certified banking product. |
-| [**CivicSankalp**](https://github.com/onkardamal/CivicSankalp) · Expo · Express · PostgreSQL | A citizen-facing issue-reporting app with GPS, category and photo capture, plus an admin dashboard and optional AI triage. |
-| [**CropMate**](https://github.com/onkardamal/crop-mate) · Python · Flask · scikit-learn | Crop recommendations from soil and climate readings, alongside crop comparison, a profitability estimator, and a seasonal calendar for 22 crops. Builds on an initial model and app by [@Chando0185](https://github.com/Chando0185). |
-| [**FoodRescue AI / SaveBite**](https://github.com/onkardamal/foodrescue-ai) · React · TypeScript · Firebase | A food-inventory and donation demo with expiry tracking, food-safety checks, an NGO map, and optional Gemini features. Built with [@Shyamsundar-eng](https://github.com/Shyamsundar-eng) and [@Trupti-Varma](https://github.com/Trupti-Varma). |
-| [**PixelFix**](https://github.com/onkardamal/PixelFix) · HTML · CSS · JavaScript | An independent redesign concept for the NCES EduLocator: autocomplete search, a state tile map, multiple result views, comparison, and CSV export over sample data. Not affiliated with NCES. |
+| Languages | TypeScript, JavaScript, Java, Python, SQL, HTML/CSS |
+| Frontend | React, React Native (Expo), Vite, Tailwind CSS, Leaflet |
+| Backend | Spring Boot, Express, Flask, REST and OpenAPI |
+| AI and data | scikit-learn, pandas, NumPy, Gemini and OpenAI APIs |
+| Data and tooling | PostgreSQL, Drizzle ORM, Flyway, Firebase, Docker, JUnit, Playwright, GitHub Actions, Vercel |
 
-## Tools & materials
+<img src="./assets/divider.svg" alt="" width="100%">
 
-| Focus | Technologies |
-| --- | --- |
-| Languages | Python, Java, TypeScript, JavaScript, SQL |
-| Interfaces | React, React Native (Expo), Vite, Tailwind CSS |
-| Backend | Spring Boot, Express, Flask, REST, OpenAPI |
-| AI & data | scikit-learn, pandas, NumPy, Gemini and OpenAI APIs |
-| Infrastructure & testing | PostgreSQL, Drizzle ORM, Flyway, Firebase, Docker, JUnit, Playwright, GitHub Actions, Vercel |
+## Community and background
 
-## Outside the code
-
-- Founder & President, **HackerRank Campus Crew (HCC)** at DKTE
+- **Founder & President**, HackerRank Campus Crew (HCC), DKTE
 - **HackerRank Ambassador**
 - **Google Student Ambassador**, 2026
-- **B.Tech CSE (AI & ML)** · Honors with Research
-
----
-
-<p align="left">
-  <sub>Currently learning, building, testing assumptions, and iterating.</sub>
-</p>
+- **B.Tech CSE (AI & ML)**, Honors with Research
