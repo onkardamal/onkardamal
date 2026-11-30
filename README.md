@@ -53,10 +53,6 @@ I'm Onkar, a Computer Science (AI & ML) student. I build practical software and 
 
 <p>A design exercise, not an official NCES or government site.</p>
 
-### Research in progress
-
-**Acoustic Reef Research** (private repository). Proposal stage, readiness 1/5. No audio has been decoded, no model has been trained, and there are no results yet.
-
 <img src="./assets/divider.svg" alt="" width="100%">
 
 ## Tech I work with
