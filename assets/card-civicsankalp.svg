@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+  <title id="t">CivicSankalp project card</title>
+  <desc id="d">Civic issue reporting app with an admin dashboard. Expo, Express, PostgreSQL, Drizzle.</desc>
+  <defs>
+    <linearGradient id="c2-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#111A2E"/>
+    </linearGradient>
+    <linearGradient id="c2-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <pattern id="c2-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#22D3EE" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="c2-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.22"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="300" rx="14" fill="url(#c2-bg)"/>
+  <rect width="600" height="300" rx="14" fill="url(#c2-grid)"/>
+  <rect x="0.5" y="0.5" width="599" height="299" rx="14" fill="none" stroke="#1E2A44"/>
+  <circle cx="500" cy="96" r="120" fill="url(#c2-glow)"/>
+  <g><line x1="500.0" y1="96.0" x2="451.6" y2="65.2" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="1.5"/><line x1="500.0" y1="96.0" x2="544.0" y2="56.4" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.5"/><line x1="500.0" y1="96.0" x2="557.2" y2="118.0" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="1.5"/><line x1="500.0" y1="96.0" x2="460.4" y2="135.6" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.5"/><line x1="500.0" y1="96.0" x2="508.8" y2="151.0" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="1.5"/><line x1="451.6" y1="65.2" x2="429.6" y2="100.4" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.5"/><line x1="460.4" y1="135.6" x2="429.6" y2="100.4" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="1.5"/><line x1="544.0" y1="56.4" x2="557.2" y2="118.0" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.5"/><line x1="557.2" y1="118.0" x2="508.8" y2="151.0" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="1.5"/><circle cx="500" cy="96" r="9.7" fill="none" stroke="url(#c2-accent)" stroke-width="2.5"/><circle cx="500" cy="96" r="3.5" fill="#8B5CF6"/><circle cx="451.6" cy="65.2" r="3.1" fill="#0B1220" stroke="#22D3EE" stroke-width="2"/><circle cx="544.0" cy="56.4" r="3.1" fill="#0B1220" stroke="#8B5CF6" stroke-width="2"/><circle cx="557.2" cy="118.0" r="3.1" fill="#0B1220" stroke="#22D3EE" stroke-width="2"/><circle cx="460.4" cy="135.6" r="3.1" fill="#0B1220" stroke="#8B5CF6" stroke-width="2"/><circle cx="508.8" cy="151.0" r="3.1" fill="#0B1220" stroke="#22D3EE" stroke-width="2"/><circle cx="429.6" cy="100.4" r="3.1" fill="#0B1220" stroke="#8B5CF6" stroke-width="2"/></g>
+  <text x="36" y="58" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2.5" fill="#8B5CF6">CIVIC TECH  //  MOBILE</text>
+  <text x="34" y="124" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.5" fill="#E6EDF7">CivicSankalp</text>
+  <text x="36" y="164" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" fill="#93A1BC">Report, track and resolve local</text>
+  <text x="36" y="190" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" fill="#93A1BC">civic issues, with optional AI triage</text>
+  <rect x="36.0" y="232" width="54.6" height="26.6" rx="13.3" fill="#152039" stroke="#1E2A44"/><text x="46.5" y="249.6" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#E6EDF7">Expo</text><rect x="98.3" y="232" width="79.8" height="26.6" rx="13.3" fill="#152039" stroke="#1E2A44"/><text x="108.8" y="249.6" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#E6EDF7">Express</text><rect x="185.8" y="232" width="105.0" height="26.6" rx="13.3" fill="#152039" stroke="#1E2A44"/><text x="196.3" y="249.6" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#E6EDF7">PostgreSQL</text><rect x="298.5" y="232" width="79.8" height="26.6" rx="13.3" fill="#152039" stroke="#1E2A44"/><text x="309.0" y="249.6" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#E6EDF7">Drizzle</text>
+  <rect x="36" y="296" width="528" height="4" rx="2" fill="url(#c2-accent)" opacity="0.85"/>
+</svg>
