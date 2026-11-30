@@ -27,7 +27,7 @@ I'm Onkar, a Computer Science (AI & ML) student. I build practical software and 
 
 <p><a href="https://github.com/onkardamal/CivicSankalp">CivicSankalp repository</a></p>
 
-<p>A GitHub Actions workflow runs lint, typecheck, a server build and an API smoke test against PostgreSQL.</p>
+<p>A GitHub Actions workflow is configured to run lint, typecheck, a server build and an API smoke test against PostgreSQL.</p>
 
 <p align="center"><a href="https://github.com/onkardamal/crop-mate"><img src="./assets/card-cropmate.svg" alt="CropMate: crop recommendation. Python, Flask, scikit-learn." width="600"></a></p>
 
