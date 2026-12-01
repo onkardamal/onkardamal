@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-labelledby="t">
+  <title id="t">Onkar Damale. Release notes, 2024 to 2026: 273 commits across 5 public projects.</title>
+  <rect width="1200" height="660" fill="#F4F1EA"/>
+  <rect width="560" height="660" fill="#FF4F1F"/>
+  <text x="48" y="84" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="22" fill="#111111">RELEASE NOTES · 2024–2026</text>
+  <text x="40" y="310" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="160" font-weight="900" textLength="470" lengthAdjust="spacingAndGlyphs" fill="#111111">Onkar</text>
+  <text x="40" y="460" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="160" font-weight="900" textLength="470" lengthAdjust="spacingAndGlyphs" fill="#F4F1EA">Damale</text>
+  <text x="48" y="560" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="600" fill="#111111">Builds intelligent systems</text>
+  <text x="48" y="598" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="600" fill="#111111">people can actually use.</text>
+  <text x="634" y="140" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="130" font-weight="900" letter-spacing="-5" fill="#FF4F1F">273</text>
+  <text x="640" y="184" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="20" fill="#111111">COMMITS ACROSS 5 RELEASES</text>
+  <text x="640" y="262" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="16" fill="#5B5852">VERSION</text>
+  <text x="790" y="262" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="16" fill="#5B5852">RELEASE</text>
+  <text x="1150" y="262" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="16" fill="#5B5852">COMMITS</text>
+  <line x1="640" y1="290" x2="1150" y2="290" stroke="#111111" stroke-width="1.5"/>
+  <text x="640" y="330" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="20" fill="#5B5852">2026.07.18</text>
+  <text x="790" y="330" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="800" fill="#111111">SecureBank</text>
+  <text x="1150" y="330" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="20" fill="#111111">33</text>
+  <line x1="640" y1="350" x2="1150" y2="350" stroke="#111111" stroke-width="1.5"/>
+  <text x="640" y="390" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="20" fill="#5B5852">2026.03.26</text>
+  <text x="790" y="390" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="800" fill="#111111">PixelFix</text>
+  <text x="1150" y="390" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="20" fill="#111111">8</text>
+  <line x1="640" y1="410" x2="1150" y2="410" stroke="#111111" stroke-width="1.5"/>
+  <text x="640" y="450" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="20" fill="#5B5852">2026.03.23</text>
+  <text x="790" y="450" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="800" fill="#111111">CivicSankalp</text>
+  <text x="1150" y="450" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="20" fill="#111111">52</text>
+  <line x1="640" y1="470" x2="1150" y2="470" stroke="#111111" stroke-width="1.5"/>
+  <text x="640" y="510" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="20" fill="#5B5852">2026.01.04</text>
+  <text x="790" y="510" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="800" fill="#111111">FoodRescue AI</text>
+  <text x="1150" y="510" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="20" fill="#111111">145</text>
+  <line x1="640" y1="530" x2="1150" y2="530" stroke="#111111" stroke-width="1.5"/>
+  <text x="640" y="570" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="20" fill="#5B5852">2024.12.27</text>
+  <text x="790" y="570" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="800" fill="#111111">CropMate</text>
+  <text x="1150" y="570" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="20" fill="#111111">35</text>
+  <line x1="640" y1="590" x2="1150" y2="590" stroke="#111111" stroke-width="1.5"/>
+  <rect x="640" y="612" width="80" height="10" fill="#FF4F1F"/>
+</svg>
