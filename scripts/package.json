@@ -1,0 +1,12 @@
+{
+  "name": "profile-cards",
+  "private": true,
+  "description": "Generates the animated SVG cards and README for github.com/onkardamal",
+  "scripts": {
+    "build": "node gen.js .. && node readme.js .."
+  },
+  "dependencies": {
+    "opentype.js": "1.3.4",
+    "subset-font": "2.9.0"
+  }
+}
