@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+  <title id="t">PixelFix: UI/UX · Frontend</title>
+  <desc id="d">Figure 4. PixelFix, created Mar 2026. HTML, CSS, JavaScript. Generated contour terrain with one ring per 10 of its 8 commits on main.</desc>
+  <defs>
+    <clipPath id="pc3"><rect width="600" height="300" rx="12"/></clipPath>
+    <linearGradient id="pf3" x1="0" y1="0" x2="1" y2="0"><stop offset=".35" stop-color="#121614"/><stop offset=".62" stop-color="#121614" stop-opacity="0"/></linearGradient>
+    <pattern id="pg3" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".5" fill="#d6dbd1" opacity=".06"/></pattern>
+  </defs>
+  <g clip-path="url(#pc3)">
+    <rect width="600" height="300" fill="#121614"/>
+    <rect width="600" height="300" fill="url(#pg3)"/>
+    <path d="M247 25h6M250 22v6M247 75h6M250 72v6M247 125h6M250 122v6M247 175h6M250 172v6M247 225h6M250 222v6M247 275h6M250 272v6M297 25h6M300 22v6M297 75h6M300 72v6M297 125h6M300 122v6M297 175h6M300 172v6M297 225h6M300 222v6M297 275h6M300 272v6M347 25h6M350 22v6M347 75h6M350 72v6M347 125h6M350 122v6M347 175h6M350 172v6M347 225h6M350 222v6M347 275h6M350 272v6M397 25h6M400 22v6M397 75h6M400 72v6M397 125h6M400 122v6M397 175h6M400 172v6M397 225h6M400 222v6M397 275h6M400 272v6M447 25h6M450 22v6M447 75h6M450 72v6M447 125h6M450 122v6M447 175h6M450 172v6M447 225h6M450 222v6M447 275h6M450 272v6M497 25h6M500 22v6M497 75h6M500 72v6M497 125h6M500 122v6M497 175h6M500 172v6M497 225h6M500 222v6M497 275h6M500 272v6M547 25h6M550 22v6M547 75h6M550 72v6M547 125h6M550 122v6M547 175h6M550 172v6M547 225h6M550 222v6M547 275h6M550 272v6" stroke="#d6dbd1" stroke-width="1" opacity=".16"/>
+    <g fill="none" stroke="#d6dbd1" stroke-width="1.1" opacity=".34"><path d="M477.4 154.2 L477.3 155.3 L477.1 156.3 L476.8 157.4 L476.3 158.4 L475.8 159.4 L475.3 160.3 L474.6 161.2 L474.0 162.1 L473.2 162.9 L472.4 163.7 L471.6 164.4 L470.7 165.1 L469.8 165.7 L468.8 166.3 L467.8 166.8 L466.8 167.3 L465.7 167.7 L464.6 168.0 L463.5 168.2 L462.4 168.4 L461.3 168.5 L460.2 168.6 L459.2 168.6 L458.1 168.6 L457.1 168.6 L456.2 168.6 L455.2 168.6 L454.3 168.7 L453.4 168.8 L452.4 168.9 L451.5 169.1 L450.5 169.3 L449.5 169.6 L448.4 169.8 L447.3 170.1 L446.1 170.3 L444.8 170.5 L443.5 170.7 L442.2 170.8 L440.8 170.7 L439.5 170.6 L438.1 170.4 L436.9 170.0 L435.7 169.5 L434.6 168.9 L433.6 168.2 L432.7 167.4 L431.9 166.5 L431.2 165.5 L430.7 164.5 L430.2 163.5 L429.9 162.5 L429.6 161.4 L429.5 160.3 L429.4 159.3 L429.3 158.2 L429.3 157.2 L429.4 156.2 L429.4 155.2 L429.6 154.2 L429.8 153.2 L430.0 152.3 L430.3 151.3 L430.7 150.4 L431.1 149.5 L431.6 148.7 L432.1 147.8 L432.8 147.0 L433.4 146.3 L434.2 145.6 L434.9 144.9 L435.7 144.2 L436.5 143.6 L437.3 143.1 L438.1 142.5 L439.0 141.9 L439.8 141.4 L440.6 140.9 L441.4 140.3 L442.3 139.8 L443.1 139.2 L444.0 138.7 L444.9 138.1 L445.9 137.6 L446.9 137.2 L447.9 136.8 L449.0 136.5 L450.1 136.2 L451.3 136.0 L452.4 136.0 L453.6 136.0 L454.8 136.1 L455.9 136.4 L457.0 136.7 L458.0 137.1 L459.1 137.5 L460.0 138.0 L461.0 138.5 L461.8 139.1 L462.7 139.6 L463.6 140.2 L464.4 140.7 L465.3 141.2 L466.2 141.7 L467.1 142.2 L468.0 142.7 L469.0 143.2 L470.0 143.8 L471.0 144.4 L471.9 145.0 L472.9 145.7 L473.8 146.4 L474.6 147.2 L475.4 148.1 L476.0 149.0 L476.6 150.0 L477.0 151.0 L477.3 152.1 L477.4 153.1Z"/></g>
+    <rect width="600" height="300" fill="url(#pf3)"/>
+    <circle cx="452.4" cy="154.2" r="4.5" fill="#bccaa8"/>
+  </g>
+  <text x="34" y="54" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="18" letter-spacing="2.5" fill="#bccaa8">FIG. 04 · MAR 2026</text>
+  <text x="32" y="190" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1" fill="#eef1ea">PixelFix</text>
+  <text x="34" y="226" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="19" letter-spacing="1.5" fill="#a8b0a3">UI/UX · FRONTEND</text>
+  <text x="34" y="266" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="17" letter-spacing="1" fill="#a8b0a3">HTML · CSS · JavaScript  ·  8 commits</text>
+  <rect x=".75" y=".75" width="598.5" height="298.5" rx="12" fill="none" stroke="#2a312d" stroke-width="1.5"/>
+</svg>
