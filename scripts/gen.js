@@ -19,6 +19,7 @@ const REPO = process.argv[2];
 if (!REPO) { console.error('usage: node gen.js <profileRepoDir>'); process.exit(1); }
 const HERE = __dirname;
 const CAL = JSON.parse(fs.readFileSync(path.join(HERE, 'data/calendar.json'), 'utf8'));
+const LIVE_STATS = JSON.parse(fs.readFileSync(path.join(HERE, 'data/stats.json'), 'utf8')); // fetch-LIVE_STATS.js
 const AVATAR = fs.readFileSync(path.join(HERE, 'avatar.jpg')).toString('base64');
 
 // ------------------------------------------------------------------ palettes
@@ -159,6 +160,7 @@ const PROJECTS = [
   { n: 'PixelFix', repo: 'PixelFix', tag: 'UI/UX · FRONTEND', stack: ['HTML', 'CSS', 'JavaScript'], c: 8, url: 'pixel-fix.vercel.app',
     d: 'Independent redesign of the NCES EduLocator: autocomplete, a state tile map, comparison and CSV export.' },
 ];
+PROJECTS.forEach(p => { if (LIVE_STATS.commits[p.repo] > 0) p.c = LIVE_STATS.commits[p.repo]; });
 const TOTAL_COMMITS = PROJECTS.reduce((a, p) => a + p.c, 0);
 const LIVE = PROJECTS.filter(p => p.url).length;
 const STACK = [
@@ -253,11 +255,11 @@ function title(t, label, right, name = 'title') {
 
 // Public repos and orgs outside this account, plus one private repo by request
 // (name and PR count only). GitHub search, signed in, Dec 2026.
-const TOTAL_PRS = 34; // all pull requests authored, own repos included
+const TOTAL_PRS = LIVE_STATS.prs; // all pull requests authored, own repos included
 const CONTRIB = [
-  { name: 'HCC-platform', owner: 'HCC-DKTE-Organization', logo: 'hcc.png', private: true, what: 'The HCC community platform: redesign, self-hosting and a Next.js security patch.', metric: '3 MERGED PRS', href: 'https://github.com/HCC-DKTE-Organization' },
-  { name: 'WealthVault-AI', owner: 'aaryaakhandwani', mono: 'WV', what: 'FastAPI backend foundation and the liquidation scoring core.', metric: '5 MERGED PRS', href: 'https://github.com/aaryaakhandwani/WealthVault-AI' },
-  { name: 'acoustic-reef', owner: 'mo-farooq', mono: 'AR', what: 'Safer inference for AI coral-reef health monitoring.', metric: '2 MERGED PRS', href: 'https://github.com/mo-farooq/acoustic-reef' },
+  { name: 'HCC-platform', owner: 'HCC-DKTE-Organization', logo: 'hcc.png', private: true, what: 'The HCC community platform: redesign, self-hosting and a Next.js security patch.', metric: `${LIVE_STATS.merged['HCC-platform']} MERGED PRS`, href: 'https://github.com/HCC-DKTE-Organization' },
+  { name: 'WealthVault-AI', owner: 'aaryaakhandwani', mono: 'WV', what: 'FastAPI backend: liquidation, risk, portfolio and finance engines, plus auth and CI.', metric: `${LIVE_STATS.merged['WealthVault-AI']} MERGED PRS`, href: 'https://github.com/aaryaakhandwani/WealthVault-AI' },
+  { name: 'acoustic-reef', owner: 'mo-farooq', mono: 'AR', what: 'Safer inference for AI coral-reef health monitoring.', metric: `${LIVE_STATS.merged['acoustic-reef']} MERGED PRS`, href: 'https://github.com/mo-farooq/acoustic-reef' },
 ];
 function contrib(t, k, i) {
   const c = new Card(400, 210, `${k.name} (${k.owner}): ${k.what} ${k.metric}.`, t); const p = c.p, d = 0.1 + i * 0.1;

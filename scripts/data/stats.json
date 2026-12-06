@@ -1,0 +1,15 @@
+{
+  "commits": {
+    "foodrescue-ai": 145,
+    "CivicSankalp": 52,
+    "crop-mate": 35,
+    "TallyBrewers": 33,
+    "PixelFix": 8
+  },
+  "merged": {
+    "HCC-platform": 3,
+    "WealthVault-AI": 34,
+    "acoustic-reef": 2
+  },
+  "prs": 66
+}
