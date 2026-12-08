@@ -14,7 +14,7 @@ const link = (href, inner) => `<a href="${href}">${inner}</a>`;
 const gh = r => `https://github.com/onkardamal/${r}`;
 
 const rows = [
-  link('https://www.linkedin.com/in/onkar-haribhau-damale', pic('hero', '100%', 'Onkar Damale. Builds intelligent systems people can actually use. B.Tech CSE (AI and ML), Honors with Research. Founder and President of HackerRank Campus Crew at DKTE, HackerRank Ambassador, Google Student Ambassador 2026.')),
+  link('https://www.linkedin.com/in/onkar-haribhau-damale', pic('hero', '100%', 'Onkar Damale. I make machines useful before they get ideas of their own. B.Tech CSE (AI and ML), Honors with Research. Founder and President of HackerRank Campus Crew at DKTE, HackerRank Ambassador, Google Student Ambassador 2026.')),
   pic('graph', '100%', `Contribution graph for the last 12 months: ${CAL.total} contributions, longest streak ${CAL.longest} days, busiest day ${CAL.best.count} contributions on ${longDate(CAL.best.date)}, ${CAL.active} active days. Snapshot ${longDate(CAL.days.at(-1).date)}.`),
   [pic('stat-1', '33.333%', 'Shipped: 5 public projects since December 2024.'),
    pic('stat-2', '33.333%', `Committed: ${Object.values(C).reduce((a, b) => a + b, 0)} commits on main across all five projects.`),
@@ -30,7 +30,7 @@ const rows = [
    link('https://github.com/aaryaakhandwani/WealthVault-AI', pic('contrib-02', '33.333%', `WealthVault-AI by aaryaakhandwani: FastAPI backend: liquidation, risk, portfolio and finance engines, plus auth and CI. ${LIVE_STATS.merged['WealthVault-AI']} merged pull requests.`)),
    link('https://github.com/mo-farooq/acoustic-reef', pic('contrib-03', '33.333%', `acoustic-reef by mo-farooq: safer inference for AI coral-reef health monitoring. ${LIVE_STATS.merged['acoustic-reef']} merged pull requests.`))].join(''),
   pic('stack', '100%', 'Stack. Languages: TypeScript, JavaScript, Java, Python, SQL, HTML/CSS. Interfaces: React, React Native, Expo, Vite, Tailwind CSS, Leaflet. Backend: Spring Boot, Express, Flask, REST, OpenAPI. AI and data: scikit-learn, pandas, NumPy, Gemini API, OpenAI API. Infra and testing: PostgreSQL, Drizzle, Flyway, Firebase, Docker, JUnit, Playwright, GitHub Actions, Vercel.'),
-  link('https://www.linkedin.com/in/onkar-haribhau-damale', pic('quote', '100%', 'From a rough problem statement to something people use. Say hello on LinkedIn.')),
+  link('https://www.linkedin.com/in/onkar-haribhau-damale', pic('quote', '100%', 'Hand me a messy problem. Get back a deploy link. Say hello on LinkedIn.')),
 ];
 
 const md = `<!-- Cards in ./cards/{dark,light} are self-contained SVGs with their own subsetted

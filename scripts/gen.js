@@ -176,7 +176,7 @@ const SNAP = fmtDate(CAL.days.at(-1).date);
 
 // ------------------------------------------------------------------ cards
 function hero(t) {
-  const c = new Card(1200, 340, 'Onkar Damale. Builds intelligent systems people can actually use. B.Tech CSE (AI & ML), Honors with Research. Founder & President of HackerRank Campus Crew, HackerRank Ambassador, Google Student Ambassador 2026.', t);
+  const c = new Card(1200, 340, 'Onkar Damale. I make machines useful before they get ideas of their own. B.Tech CSE (AI & ML), Honors with Research. Founder & President of HackerRank Campus Crew, HackerRank Ambassador, Google Student Ambassador 2026.', t);
   const p = c.p;
   c.add(`<defs><radialGradient id="gl" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 0) scale(720 340)"><stop offset="0" stop-color="${p.accent}" stop-opacity="${p.glow}"/><stop offset="1" stop-color="${p.accent}" stop-opacity="0"/></radialGradient><clipPath id="av"><circle cx="1010" cy="170" r="112"/></clipPath></defs>`);
   c.rect(1, 1, 1198, 338, 'url(#gl)', { rx: 18, m: 'breathe' });
@@ -185,7 +185,7 @@ function hero(t) {
   const ew = measure('mono4', 14, eyebrow, 2.6);
   c.rect(64 + ew + 10, 64, 9, 17, p.accent, { rx: 1 }); c.parts[c.parts.length - 1] = `<g class="caret">${c.parts.at(-1)}</g>`;
   c.text(64, 168, 'Onkar Damale', 'sans7', 82, p.ink, { track: -2.5, max: 760, m: 'r', d: 0.15 });
-  c.text(66, 212, 'Builds intelligent systems people can actually use.', 'sans5', 22, p.muted, { max: 760, m: 'r', d: 0.3 });
+  c.text(66, 212, 'I make machines useful before they get ideas of their own.', 'sans5', 22, p.muted, { max: 760, m: 'r', d: 0.3 });
   c.rect(66, 234, 140, 4, p.accent, { rx: 2, m: 'g', d: 0.5 });
   let x = 64;
   ['HCC · FOUNDER & PRESIDENT', 'HACKERRANK AMBASSADOR', "GOOGLE STUDENT AMBASSADOR '26"].forEach((l, i) => {
@@ -323,9 +323,9 @@ function stack(t) {
 }
 
 function quote(t) {
-  const c = new Card(1200, 170, 'From a rough problem statement to something people can use. Say hello on LinkedIn.', t); const p = c.p;
+  const c = new Card(1200, 170, 'Hand me a messy problem, get back a deploy link. Say hello on LinkedIn.', t); const p = c.p;
   c.rect(576, 32, 48, 4, p.accent, { rx: 2, m: 'g' });
-  c.text(600, 98, 'From a rough problem statement to something people use.', 'serif', 40, p.ink, { anchor: 'middle', max: 1100, m: 'r', d: 0.1 });
+  c.text(600, 98, 'Hand me a messy problem. Get back a deploy link.', 'serif', 40, p.ink, { anchor: 'middle', max: 1100, m: 'r', d: 0.1 });
   c.text(600, 136, 'SAY HELLO ON LINKEDIN  →', 'mono4', 12, p.muted, { anchor: 'middle', track: 3, m: 'f', d: 0.3 });
   return c.frame({ fill: p.canvas });
 }
