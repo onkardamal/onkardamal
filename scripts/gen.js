@@ -258,7 +258,7 @@ function title(t, label, right, name = 'title') {
 const TOTAL_PRS = LIVE_STATS.prs; // all pull requests authored, own repos included
 const CONTRIB = [
   { name: 'HCC-platform', owner: 'HCC-DKTE-Organization', logo: 'hcc.png', private: true, what: 'The HCC community platform: redesign, self-hosting and a Next.js security patch.', metric: `${LIVE_STATS.merged['HCC-platform']} MERGED PRS`, href: 'https://github.com/HCC-DKTE-Organization' },
-  { name: 'WealthVault-AI', owner: 'aaryaakhandwani', mono: 'WV', what: 'FastAPI backend: liquidation, risk, portfolio and finance engines, plus auth and CI.', metric: `${LIVE_STATS.merged['WealthVault-AI']} MERGED PRS`, href: 'https://github.com/aaryaakhandwani/WealthVault-AI' },
+  { name: 'WealthVault-AI', owner: 'aaryaakhandwani', mono: 'WV', what: 'FastAPI backend: risk, portfolio and finance engines, OIDC auth and tenant-safe Postgres.', metric: `${LIVE_STATS.merged['WealthVault-AI']} MERGED PRS`, href: 'https://github.com/aaryaakhandwani/WealthVault-AI' },
   { name: 'acoustic-reef', owner: 'mo-farooq', mono: 'AR', what: 'Safer inference for AI coral-reef health monitoring.', metric: `${LIVE_STATS.merged['acoustic-reef']} MERGED PRS`, href: 'https://github.com/mo-farooq/acoustic-reef' },
 ];
 function contrib(t, k, i) {
